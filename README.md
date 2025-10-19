@@ -53,7 +53,6 @@ When a new comment is added to a post, an automatic email is sent to the post au
 The service was configured in the `.env` file using the following key:
 
 ```env
-SENDINBLUE_API_KEY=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
 
 
 ##🔗 5. API Endpoints & Testing
