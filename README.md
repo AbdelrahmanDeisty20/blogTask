@@ -50,10 +50,6 @@ All sensitive routes are secured so that only authenticated users can create, ed
 Email notifications were implemented using **Brevo (formerly Sendinblue)**.  
 When a new comment is added to a post, an automatic email is sent to the post author.
 
-The service was configured in the `.env` file using the following key:
-
-```env
-
 
 ##🔗 5. API Endpoints & Testing
 
